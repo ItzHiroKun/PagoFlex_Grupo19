@@ -50,13 +50,9 @@ Aplicación móvil nativa en Kotlin y Jetpack Compose para recaudación y gesti�
 4. Pruebas: `./gradlew testDebugUnitTest` · Cobertura: `./gradlew jacocoTestReport`.
 5. Nota: al cambiar la versión de la base local (v2) se recrea la BD; si falla la instalación, desinstalar la app previa.
 
-## 7. APK firmado
-* APK: `entregables/app-release.apk`
-* Keystore: `entregables/pagoflex_key.jks` (configuración de firma en `app/build.gradle.kts`)
-
-## 8. Código fuente
+## 7. Código fuente
 * App móvil: este repositorio, carpeta `app/`.
-* Microservicios: `<RUTA_O_URL_DEL_CODIGO_DE_MICROSERVICIOS>`
+* Microservicios: `https://github.com/ItzHiroKun/pagoflex-backend`
 
-## 9. Evidencia de trabajo colaborativo
-Historial de commits por persona en GitHub y tablero Trello: `<ENLACES>`.
+## 8. Evidencia de trabajo colaborativo
+Historial de commits por persona en GitHub
